@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card</title>
+    <style>
+        body {
+            background-color: #2b273d;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #profilecard {
+            text-align: center;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        button {
+            background-color: #4a687b;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+       .activestatus {
+    border: 2px solid green
+}
+        .inactivestatus {
+    border: 2px solid red 
+}
+
+    </style>
+</head>
+<body>
+    <div id="profilecard">
+        <img id="profile-pic" src="https://i.postimg.cc/7Lbqb2d2/pexels-photo-220453.jpg" alt="Profile Picture">
+        <h2 id="profileName" data-name="John Doe">Hello I am John Doe</h2>
+        <p><span id="profile-id" data-id="Software Engineer"> I am a Software Engineer</span></p>
+        <p><span id="profile-bio" data-bio="Passionate about coding and learning new technologies.">I am Passionate about coding and learning new technologies.</span></p>
+        
+        <button id="UpdateNameBtn">Update Name</button>
+        <button id="UpdateRoleBtn">Update Role</button>
+        <button id="ToggleStatusBtn">Toggle Status</button>
+        <button id="changeImageBtn">Change Image</button>
+    </div>
+
+    <script src="Dynamic-profile-card.js"></script>
+</body>
+</html>
